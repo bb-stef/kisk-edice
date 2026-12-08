@@ -184,6 +184,8 @@ p { margin: 0 0 1em; }
 .spine-1 { background: linear-gradient(180deg, #d9a043 0%, #b07030 55%, #5e3a1d 100%); }
 .spine-2 { background: linear-gradient(180deg, #3b5263 0%, #4b6272 50%, #1e2a33 100%); }
 .spine-3 { background: linear-gradient(180deg, #5c1f22 0%, #3a1719 55%, #171012 100%); }
+.spine-4 { background: linear-gradient(180deg, #4f7a6c 0%, #2f5a4e 55%, #163029 100%); }
+.spine-5 { background: linear-gradient(180deg, #a89a74 0%, #7a6f52 55%, #39352a 100%); }
 .spine-num {
   position: absolute;
   top: 3.5cqh;
@@ -307,6 +309,23 @@ p { margin: 0 0 1em; }
     linear-gradient(162deg, transparent 0 66%, #77716d 69%, #5b5653 80%, transparent 84%),
     radial-gradient(ellipse 70% 40% at 75% 15%, #8a2c2c 0, transparent 70%),
     linear-gradient(180deg, #5c1f22 0%, #3a1719 55%, #171012 100%);
+}
+
+/* připravované svazky: Lvov 50. let (zelenomodrá, terakota střech), válečný Kyjev (khaki, kouř) */
+.cover-4 .cover-art {
+  background:
+    radial-gradient(ellipse 22% 9% at 30% 62%, #c4673f 0 40%, transparent 100%),
+    radial-gradient(ellipse 14% 7% at 62% 58%, #b45a37 0 40%, transparent 100%),
+    radial-gradient(ellipse 60% 35% at 70% 18%, #9fc2b2 0, transparent 70%),
+    radial-gradient(ellipse 70% 40% at 25% 90%, #142a24 0, transparent 70%),
+    linear-gradient(180deg, #5d8a7b 0%, #3f6d60 45%, #2a4c43 75%, #142a24 100%);
+}
+.cover-5 .cover-art {
+  background:
+    radial-gradient(ellipse 45% 25% at 65% 35%, rgba(225,220,205,.75) 0, transparent 70%),
+    radial-gradient(circle at 28% 72%, #d98a3c 0 2%, rgba(217,138,60,.4) 5%, transparent 11%),
+    linear-gradient(168deg, transparent 0 55%, #4d4a3a 60%, #3c3a2e 70%, transparent 76%),
+    linear-gradient(180deg, #b9ac86 0%, #918560 45%, #5f5841 75%, #2c2a22 100%);
 }
 
 .cover-series, .cover-publisher {
@@ -457,6 +476,18 @@ p { margin: 0 0 1em; }
 /* Výhled */
 .upcoming { padding-left: 1.1rem; margin: 0 0 1.25rem; }
 .upcoming li { margin-bottom: 0.3rem; }
+.upcoming-visual {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: clamp(1rem, 3vw, 2rem);
+  margin-top: 2rem;
+}
+.mini-book { width: clamp(130px, 14vw, 170px); }
+.mini-book .cover-wrap { margin-bottom: 0; }
+.mini-shelf { margin: 0; }
+.shelf.shelf-sm { height: clamp(200px, 20vw, 250px); padding: 0 .5rem; border-bottom-width: 6px; }
+.upcoming-note { text-align: left; max-width: 520px; margin: 1rem 0 0; }
 
 /* Tým */
 .team {
