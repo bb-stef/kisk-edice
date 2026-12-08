@@ -232,9 +232,7 @@ p { margin: 0 0 1em; }
   overflow: visible;
 }
 .thread path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
-.th-shadow { stroke: rgba(0,0,0,.4); stroke-width: 1.8; transform: translate(.3px, .55px); }
 .th { stroke: #d8392a; stroke-width: 1.3; }
-.th-twist { stroke: rgba(255,214,196,.6); stroke-width: .38; stroke-dasharray: .8 1; }
 
 /* hřbety vedle sebe na poličce */
 .shelf-block { margin-top: clamp(3rem, 6vw, 4.5rem); }
