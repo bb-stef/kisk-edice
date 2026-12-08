@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -41,11 +41,36 @@
 
   <!-- ÚVOD -->
   <section class="hero">
-    <div class="wrap">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
       <p class="eyebrow">Nová edice · podzim 2027</p>
       <h1 class="hero-title">Nytka</h1>
       <p class="hero-sub">Ukrajinské autorky o paměti 20.&nbsp;století</p>
       <p class="hero-lead">Edice Nytka přináší českým čtenářům romány současných ukrajinských autorek, které u&nbsp;nás zatím knižně nevyšly, přestože doma i&nbsp;v&nbsp;zahraničí získaly významná ocenění. Každá z&nbsp;knih se vrací do jiné části 20.&nbsp;století, ať už je to bukovinská vesnice, kde se během války střídala rumunská, německá a&nbsp;sovětská moc, příběh zapomenutého bojovníka za ukrajinskou nezávislost, nebo nejistá devadesátá léta po rozpadu Sovětského svazu.</p>
+      </div>
+      <figure class="hero-shelf">
+        <div class="shelf" aria-hidden="true">
+            <div class="spine shelf-spine spine-1" style="--sp:14.5">
+              <svg class="thread" viewBox="0 0 14.5 200" preserveAspectRatio="none" aria-hidden="true"><path class="th" d="M0 26 C8 26 6.5 38 14.5 38"/></svg>
+              <span class="spine-num">1</span>
+              <span class="spine-text"><span class="spine-title">Sladká Darusja</span><span class="spine-author">Marija Matios</span></span>
+              <span class="spine-pub">Mavka</span>
+            </div>
+            <div class="spine shelf-spine spine-2" style="--sp:18.5">
+              <svg class="thread" viewBox="0 0 18.5 200" preserveAspectRatio="none" aria-hidden="true"><path class="th" d="M0 38 C10.2 38 8.3 30 18.5 30"/></svg>
+              <span class="spine-num">2</span>
+              <span class="spine-text"><span class="spine-title">Zapomnění</span><span class="spine-author">Tanja Maljarčuk</span></span>
+              <span class="spine-pub">Mavka</span>
+            </div>
+            <div class="spine shelf-spine spine-3" style="--sp:25">
+              <svg class="thread" viewBox="0 0 25 200" preserveAspectRatio="none" aria-hidden="true"><path class="th" d="M0 30 C13.8 30 11.2 44 25 44"/></svg>
+              <span class="spine-num">3</span>
+              <span class="spine-text"><span class="spine-title">Ivan a&nbsp;Feba</span><span class="spine-author">Oksana Lucyšyna</span></span>
+              <span class="spine-pub">Mavka</span>
+            </div>
+        </div>
+        <figcaption class="shelf-note">Tři svazky vedle sebe: červená nit vede z&nbsp;hřbetu na hřbet.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -111,7 +136,7 @@
   <section id="knihy" class="section section-tint">
     <div class="wrap">
       <p class="eyebrow">Knihy</p>
-      <p class="section-lead">Obálky jsou abstraktní malby bez figur a&nbsp;fotografií. Každý svazek má vlastní paletu, která odkazuje k&nbsp;místu a&nbsp;náladě knihy: medová a&nbsp;karpatská zeleň Bukoviny, vybledlá modrošedá zapomnění, temná vínová a&nbsp;žulová šeď kyjevských devadesátek. Svazky spojuje červená nit, podle které se edice jmenuje (ukrajinsky <em>nytka</em> znamená nit): vede přes hřbet na přední obálku a&nbsp;na každém dalším svazku udělá o&nbsp;jedno očko víc. Typografie je u&nbsp;všech svazků stejná a&nbsp;na obálce je vždy jméno překladatele.</p>
+      <p class="section-lead">Obálky jsou abstraktní malby bez figur a&nbsp;fotografií. Každý svazek má vlastní paletu, která odkazuje k&nbsp;místu a&nbsp;náladě knihy: medová a&nbsp;karpatská zeleň Bukoviny, vybledlá modrošedá zapomnění, temná vínová a&nbsp;žulová šeď kyjevských devadesátek. Svazky spojuje červená nit, podle které se edice jmenuje (ukrajinsky <em>nytka</em> znamená nit): vede přes hřbet na přední obálku a&nbsp;na každém dalším svazku udělá o&nbsp;jedno očko víc. Když knihy stojí v&nbsp;pořadí vedle sebe, nit na hřbetu jednoho svazku navazuje na další. Šířka hřbetu odpovídá rozsahu knihy: 224, 288 a&nbsp;400 tiskových stran dávají hřbet 14,5, 18,5 a&nbsp;25&nbsp;mm (papír 80&nbsp;g/m²). Typografie je u&nbsp;všech svazků stejná a&nbsp;na obálce je vždy jméno překladatele.</p>
 
       <div class="books">
 
@@ -207,30 +232,6 @@
 
       </div>
 
-      <div class="shelf-block">
-        <h3 class="small-heading">Na poličce</h3>
-        <p class="shelf-note">Červená nit vede přes hřbety všech svazků. Když knihy stojí v&nbsp;pořadí vedle sebe, nit na hřbetu jednoho svazku navazuje na další a&nbsp;pokračuje i&nbsp;na přední obálku. Šířka hřbetu odpovídá rozsahu knihy: 224, 288 a&nbsp;400 tiskových stran (hřbet 14,5, 18,5 a&nbsp;25&nbsp;mm při papíru 80&nbsp;g/m²).</p>
-        <div class="shelf" aria-hidden="true">
-            <div class="spine shelf-spine spine-1" style="--sp:14.5">
-              <svg class="thread" viewBox="0 0 14.5 200" preserveAspectRatio="none" aria-hidden="true"><path class="th" d="M0 26 C8 26 6.5 38 14.5 38"/></svg>
-              <span class="spine-num">1</span>
-              <span class="spine-text"><span class="spine-title">Sladká Darusja</span><span class="spine-author">Marija Matios</span></span>
-              <span class="spine-pub">Mavka</span>
-            </div>
-            <div class="spine shelf-spine spine-2" style="--sp:18.5">
-              <svg class="thread" viewBox="0 0 18.5 200" preserveAspectRatio="none" aria-hidden="true"><path class="th" d="M0 38 C10.2 38 8.3 30 18.5 30"/></svg>
-              <span class="spine-num">2</span>
-              <span class="spine-text"><span class="spine-title">Zapomnění</span><span class="spine-author">Tanja Maljarčuk</span></span>
-              <span class="spine-pub">Mavka</span>
-            </div>
-            <div class="spine shelf-spine spine-3" style="--sp:25">
-              <svg class="thread" viewBox="0 0 25 200" preserveAspectRatio="none" aria-hidden="true"><path class="th" d="M0 30 C13.8 30 11.2 44 25 44"/></svg>
-              <span class="spine-num">3</span>
-              <span class="spine-text"><span class="spine-title">Ivan a&nbsp;Feba</span><span class="spine-author">Oksana Lucyšyna</span></span>
-              <span class="spine-pub">Mavka</span>
-            </div>
-        </div>
-      </div>
     </div>
   </section>
 
